@@ -1,0 +1,10 @@
+[package]
+name = "zephyr-dts"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+allocator-api2 = "0.2.20"
+bumpalo = {version = "3.16", features = ["collections"]}
+paste = "1.0"
+beef = "0.5.2"

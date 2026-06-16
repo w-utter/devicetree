@@ -1,0 +1,10 @@
+
+properties:
+  reg:
+    items:
+      items:
+        - enum:
+            - 0x0   # memory address
+            - 0x1   # I/O address
+        - description: address
+        - description: size
